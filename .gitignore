@@ -1,0 +1,32 @@
+cat > .gitignore <<'EOF'
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+.terraform.tfstate.lock.info
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+credentials
+secrets/
+
+# Python
+__pycache__/
+.venv/
+
+# Logs
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+EOF
